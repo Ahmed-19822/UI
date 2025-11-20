@@ -1,0 +1,138 @@
+*{
+    margin: 0px auto;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: ;
+     font-family: Arial, Helvetica, sans-serif;
+     flex-wrap: wrap    ;
+}
+body{
+    background-color: #F2F0F1;
+}
+.top-nav{
+    font-size: 15px;
+    color: white;
+    background-color: black;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    flex-wrap: wrap;
+}
+.top-nav a{
+    color: white;
+   
+}
+.bot-nav{
+    display: flex;
+    align-items: center;
+    height: 90px;
+   justify-content: space-between;
+}
+.nav-link ul{
+    display: flex;
+    list-style-type: none;
+    gap: 30px;
+    color: black;
+}
+.nav-link a{
+    color: black;
+    text-decoration: none;
+}
+.nav-search input{
+    border: none;
+    background-color: #F0F0F0;
+    height: 30px;
+    width: 200px;
+    background-color: transparent;
+    outline: 0px;
+   font-size: 18px;
+
+   padding-left: 20px;
+    
+    
+}
+.nav-search img{
+    width: 16px;
+  height: 16px;
+  margin-top: 15px;
+}
+.nav-icons{
+    display: flex;
+    gap: 15px;
+    margin-top: 5px;
+}
+.mid img{
+   display: inline-block;
+   align-items: center;
+   flex-wrap: wrap;
+}
+.main-mid{ 
+    display: flex;
+}
+ .mid{
+
+margin: 120px 40px;
+ }  
+.mid p{
+    color: rgb(118, 177, 177);
+        font-family: Helvetica, Arial, sans-serif;
+        margin-top: 30px;
+        display: inline-block;
+        line-height: 1.6;
+}
+button{
+    background-color: black;
+    color: white;
+    border: none;
+   border-radius: 100px;
+    width: 200px;
+    height: 50px;
+    font-size: 15px;
+    margin-top: 30px;
+    display: inline-block;
+    margin-right: 50px;
+}
+.poto{
+    position:relative;
+    margin-left: 100px;
+   
+}
+.poto img{
+    position: absolute;
+    
+}
+.big{
+    margin-left: 400px;
+    margin-top: 100px;
+}
+.tig{
+    margin-top:250px;
+    margin-left: 40px;
+}
+.foot{
+    position: relative;
+   
+}
+div.up{
+    margin-bottom: 80px;
+}
+.brands{
+    background-color: black;
+    height: 100px;
+    width: 100%;
+    margin-top: 64px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+  
+}
+.logo{
+    display: flex;
+    gap: 90px;
+    flex-wrap: wrap;
+    
+}
